@@ -1,0 +1,11 @@
+{
+  "name": "vibe-bot",
+  "version": "1.0.0",
+  "description": "Bot de bienvenida para Discord",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.3.1"
+  }
+}
